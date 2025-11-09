@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant POS - Payment</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/sidebar.css">
+    <link rel="stylesheet" href="assets/css/payment.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <button class="sidebar-toggle">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            
+            <div class="sidebar-logo">
+                <i class="fas fa-utensils"></i>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="home.html" class="nav-item active" title="Home">
+                    <i class="fas fa-home"></i>
+                </a>
+                <a href="tables.html" class="nav-item" title="Tables">
+                    <i class="fas fa-table"></i>
+                </a>
+                <a href="customers.html" class="nav-item" title="Customers">
+                    <i class="fas fa-users"></i>
+                </a>
+                <a href="orders.html" class="nav-item" title="Orders">
+                    <i class="fas fa-receipt"></i>
+                </a>
+            </nav>
+            
+            <div class="sidebar-settings">
+                <i class="fas fa-cog"></i>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <div class="content-area">
+                <div class="payment-container">
+                    <!-- Left Side - Payment -->
+                    <div class="payment-left">
+                        <div class="payment-header">
+                            <button class="back-btn" onclick="window.history.back()">
+                                <i class="fas fa-arrow-left"></i>
+                            </button>
+                            <h1 class="payment-title">Payment</h1>
+                            <button class="choose-customer-btn">Choose Customer</button>
+                        </div>
+
+                        <div class="payment-info">
+                            200.000 VND of 800.000 VND will be remaining after this payment
+                        </div>
+
+                        <div class="payment-summary">
+                            <div class="payment-summary-row">
+                                <span>Subtotal</span>
+                                <span>750.000 VND</span>
+                            </div>
+                            <div class="payment-summary-row">
+                                <span>Tax 5%</span>
+                                <span>50.000 VND</span>
+                            </div>
+                            <div class="payment-summary-row discount">
+                                <span>Add Discount</span>
+                                <span>30%</span>
+                            </div>
+                            <div class="payment-summary-row total">
+                                <span>Total amount</span>
+                                <span>800.000 VND</span>
+                            </div>
+                        </div>
+
+                        <div class="payment-methods">
+                            <h3 class="payment-methods-title">Choose payment method</h3>
+                            
+                            <div class="payment-method active" data-method="cash">
+                                <div class="payment-method-radio"></div>
+                                <span class="payment-method-label">Cash</span>
+                                <input type="text" class="payment-method-amount" placeholder="Amount" value="600">
+                            </div>
+
+                            <div class="payment-method" data-method="credit">
+                                <div class="payment-method-radio"></div>
+                                <span class="payment-method-label">Credit</span>
+                                <input type="text" class="payment-method-amount" placeholder="Amount" value="200">
+                            </div>
+                        </div>
+
+                        <!-- Numpad -->
+                        <div class="numpad">
+                            <div class="numpad-grid">
+                                <button class="numpad-btn">1</button>
+                                <button class="numpad-btn">2</button>
+                                <button class="numpad-btn">3</button>
+                                <button class="numpad-btn">4</button>
+                                <button class="numpad-btn">5</button>
+                                <button class="numpad-btn">6</button>
+                                <button class="numpad-btn">7</button>
+                                <button class="numpad-btn">8</button>
+                                <button class="numpad-btn">9</button>
+                                <button class="numpad-btn">.</button>
+                                <button class="numpad-btn">0</button>
+                                <button class="numpad-btn"><i class="fas fa-backspace"></i></button>
+                            </div>
+                            <button class="confirm-payment-btn">Confirm payment</button>
+                        </div>
+                    </div>
+
+                    <!-- Right Side - Order Details -->
+                    <div class="payment-right">
+                        <h2 class="order-title">Order details</h2>
+                        
+                        <div class="order-info">
+                            <div class="order-info-row">
+                                <span class="order-info-label">Order ID</span>
+                                <span class="order-info-value">#345672</span>
+                            </div>
+                            <div class="order-info-row">
+                                <span class="order-info-label">Date</span>
+                                <span class="order-info-value">April 28, 2024</span>
+                            </div>
+                            <div class="order-info-row">
+                                <span class="order-info-label">Dien in</span>
+                                <span class="order-info-value">Table -06</span>
+                            </div>
+                        </div>
+
+                        <div class="items-header">
+                            <h3 class="items-title">Items</h3>
+                            <span class="items-count">4</span>
+                        </div>
+
+                        <div class="order-items">
+                            <div class="order-item">
+                                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=100&h=100&fit=crop" alt="Beef burger" class="order-item-image">
+                                <div class="order-item-details">
+                                    <h4 class="order-item-name">Beef burger</h4>
+                                    <p class="order-item-extra">Extra: Mustard</p>
+                                    <p class="order-item-extra">Drink: Pepsi</p>
+                                    <p class="order-item-extra">Fries ( small )</p>
+                                    <p class="order-item-extra">×1 Extra cheese</p>
+                                    <p class="order-item-extra">×1 Syrup</p>
+                                </div>
+                                <div class="order-item-actions">
+                                    <div class="action-icons">
+                                        <span class="action-icon"><i class="fas fa-edit"></i></span>
+                                        <span class="action-icon delete"><i class="fas fa-trash"></i></span>
+                                    </div>
+                                    <div class="order-item-controls">
+                                        <button class="quantity-btn"><i class="fas fa-minus"></i></button>
+                                        <span class="quantity-value">2</span>
+                                        <button class="quantity-btn"><i class="fas fa-plus"></i></button>
+                                    </div>
+                                    <span class="order-item-price">250.000 VND</span>
+                                </div>
+                            </div>
+
+                            <div class="order-item">
+                                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=100&h=100&fit=crop" alt="Pizza" class="order-item-image">
+                                <div class="order-item-details">
+                                    <h4 class="order-item-name">Beef burger</h4>
+                                    <p class="order-item-extra">Extra: Mustard</p>
+                                    <p class="order-item-extra">Drink: Pepsi</p>
+                                    <p class="order-item-note">Note: No cheese</p>
+                                </div>
+                                <div class="order-item-actions">
+                                    <div class="action-icons">
+                                        <span class="action-icon"><i class="fas fa-edit"></i></span>
+                                        <span class="action-icon delete"><i class="fas fa-trash"></i></span>
+                                    </div>
+                                    <div class="order-item-controls">
+                                        <button class="quantity-btn"><i class="fas fa-minus"></i></button>
+                                        <span class="quantity-value">2</span>
+                                        <button class="quantity-btn"><i class="fas fa-plus"></i></button>
+                                    </div>
+                                    <span class="order-item-price">250.000 VND</span>
+                                </div>
+                            </div>
+
+                            <div class="order-item">
+                                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=100&h=100&fit=crop" alt="Burger" class="order-item-image">
+                                <div class="order-item-details">
+                                    <h4 class="order-item-name">Beef burger</h4>
+                                    <p class="order-item-extra">Extra: Mustard</p>
+                                </div>
+                                <div class="order-item-actions">
+                                    <div class="action-icons">
+                                        <span class="action-icon"><i class="fas fa-edit"></i></span>
+                                        <span class="action-icon delete"><i class="fas fa-trash"></i></span>
+                                    </div>
+                                    <div class="order-item-controls">
+                                        <button class="quantity-btn"><i class="fas fa-minus"></i></button>
+                                        <span class="quantity-value">1</span>
+                                        <button class="quantity-btn"><i class="fas fa-plus"></i></button>
+                                    </div>
+                                    <span class="order-item-price">125.000 VND</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/payment.js"></script>
+</body>
+</html>

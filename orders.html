@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant POS - Orders</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/sidebar.css">
+    <link rel="stylesheet" href="assets/css/orders.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <button class="sidebar-toggle">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            
+            <div class="sidebar-logo">
+                <i class="fas fa-utensils"></i>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="home.html" class="nav-item" title="Home">
+                    <i class="fas fa-home"></i>
+                </a>
+                <a href="tables.html" class="nav-item" title="Tables">
+                    <i class="fas fa-table"></i>
+                </a>
+                <a href="customers.html" class="nav-item" title="Customers">
+                    <i class="fas fa-users"></i>
+                </a>
+                <a href="orders.html" class="nav-item active" title="Orders">
+                    <i class="fas fa-receipt"></i>
+                </a>
+            </nav>
+            
+            <div class="sidebar-settings">
+                <i class="fas fa-cog"></i>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <div class="content-area">
+                <!-- Page Header -->
+                <div class="page-header">
+                    <h1 class="page-title">Orders</h1>
+                    <div class="search-bar">
+                        <i class="fas fa-search search-icon"></i>
+                        <input type="text" class="search-input" placeholder="Search by ID here...">
+                    </div>
+                </div>
+
+                <!-- Order Tabs -->
+                <div class="orders-tabs">
+                    <button class="orders-tab active">Order history</button>
+                    <button class="orders-tab">orders on hold</button>
+                </div>
+
+                <!-- Filters -->
+                <div class="orders-filters">
+                    <div class="filter-dropdown">
+                        <span>Date</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="filter-dropdown">
+                        <span>Order status</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+
+                <!-- Orders Table -->
+                <div class="orders-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Order details</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Order type</th>
+                                <th>Order Status</th>
+                                <th>Price</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>3456872</td>
+                                <td>×2 Checken BBQ pizza...</td>
+                                <td>2/2/2024</td>
+                                <td>03:36</td>
+                                <td>Takeaway</td>
+                                <td><span class="order-status-badge on-hold">On Hold</span></td>
+                                <td>3.250.650 VND</td>
+                                <td>
+                                    <div class="order-actions">
+                                        <button class="order-action-btn">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="order-action-btn delete">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3456872</td>
+                                <td>×1 Vegetables pizza...</td>
+                                <td>2/2/2024</td>
+                                <td>03:37</td>
+                                <td>Dien in</td>
+                                <td><span class="order-status-badge complete">Complete</span></td>
+                                <td>506.500 VND</td>
+                                <td>
+                                    <div class="order-actions">
+                                        <button class="order-action-btn">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="order-action-btn delete">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3456872</td>
+                                <td>×3 Cheese burger</td>
+                                <td>2/2/2024</td>
+                                <td>03:30</td>
+                                <td>Takeaway</td>
+                                <td><span class="order-status-badge complete">Complete</span></td>
+                                <td>578.650 VND</td>
+                                <td>
+                                    <div class="order-actions">
+                                        <button class="order-action-btn">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="order-action-btn delete">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3456872</td>
+                                <td>×1 Vegetables pizza...</td>
+                                <td>2/2/2024</td>
+                                <td>03:20</td>
+                                <td>Dien in</td>
+                                <td><span class="order-status-badge complete">Complete</span></td>
+                                <td>560.650 VND</td>
+                                <td>
+                                    <div class="order-actions">
+                                        <button class="order-action-btn">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="order-action-btn delete">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3456872</td>
+                                <td>×2 Checken BBQ pizza...</td>
+                                <td>2/2/2024</td>
+                                <td>03:19</td>
+                                <td>Takeaway</td>
+                                <td><span class="order-status-badge canceled">Canceled</span></td>
+                                <td>578.500 VND</td>
+                                <td>
+                                    <div class="order-actions">
+                                        <button class="order-action-btn">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="order-action-btn delete">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3456872</td>
+                                <td>×1 Vegetables pizza...</td>
+                                <td>2/2/2024</td>
+                                <td>03:15</td>
+                                <td>Dien in</td>
+                                <td><span class="order-status-badge complete">Complete</span></td>
+                                <td>254.780 VND</td>
+                                <td>
+                                    <div class="order-actions">
+                                        <button class="order-action-btn">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="order-action-btn delete">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3456872</td>
+                                <td>×3 Cheese burger</td>
+                                <td>2/2/2024</td>
+                                <td>03:14</td>
+                                <td>Dien in</td>
+                                <td><span class="order-status-badge complete">Complete</span></td>
+                                <td>206.500 VND</td>
+                                <td>
+                                    <div class="order-actions">
+                                        <button class="order-action-btn">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="order-action-btn delete">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3456872</td>
+                                <td>×1 Vegetables pizza...</td>
+                                <td>2/2/2024</td>
+                                <td>03:12</td>
+                                <td>Dien in</td>
+                                <td><span class="order-status-badge canceled">Canceled</span></td>
+                                <td>700.000 VND</td>
+                                <td>
+                                    <div class="order-actions">
+                                        <button class="order-action-btn">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="order-action-btn delete">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3456872</td>
+                                <td>×3 Cheese burger</td>
+                                <td>2/2/2024</td>
+                                <td>03:10</td>
+                                <td>Takeaway</td>
+                                <td><span class="order-status-badge on-hold">On Hold</span></td>
+                                <td>913.500 VND</td>
+                                <td>
+                                    <div class="order-actions">
+                                        <button class="order-action-btn">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="order-action-btn delete">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination">
+                    <button class="pagination-btn" disabled>Prev</button>
+                    <button class="pagination-btn active">1</button>
+                    <button class="pagination-btn">2</button>
+                    <button class="pagination-btn">3</button>
+                    <span>...</span>
+                    <button class="pagination-btn">10</button>
+                    <button class="pagination-btn">Next</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/orders.js"></script>
+</body>
+</html>

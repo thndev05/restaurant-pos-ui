@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receipt - #456882</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/receipt.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="receipt-container">
+        <div class="receipt-header">
+            <div class="restaurant-name">Foody restaurant</div>
+            <h1 class="receipt-title">Thank you</h1>
+        </div>
+
+        <div class="receipt-info">
+            <div class="receipt-info-item">
+                <div class="receipt-info-label">Cashier</div>
+                <div class="receipt-info-value">Ahmed ali</div>
+            </div>
+            <div class="receipt-info-item" style="text-align: right;">
+                <div class="receipt-info-label">Order ID:</div>
+                <div class="receipt-info-value">#456882</div>
+            </div>
+            <div class="receipt-info-item">
+                <div class="receipt-info-label">Date:</div>
+                <div class="receipt-info-value">14/10/2024</div>
+            </div>
+            <div class="receipt-info-item" style="text-align: right;">
+                <div class="receipt-info-label">Time:</div>
+                <div class="receipt-info-value">03:45 AM</div>
+            </div>
+        </div>
+
+        <!-- Items Table -->
+        <div class="receipt-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Quantity</th>
+                        <th>Rate</th>
+                        <th>Amount</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Chees burger</td>
+                        <td>1</td>
+                        <td>150.000 VND</td>
+                        <td>150.000 VND</td>
+                    </tr>
+                    <tr>
+                        <td>Margherita pizza</td>
+                        <td>2</td>
+                        <td>250.000 VND</td>
+                        <td>500.000 VND</td>
+                    </tr>
+                    <tr>
+                        <td>Beef burger</td>
+                        <td>1</td>
+                        <td>100.000 VND</td>
+                        <td>100.000 VND</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Summary -->
+        <div class="receipt-summary">
+            <div class="receipt-summary-row">
+                <span class="receipt-summary-label">Subtotal</span>
+                <span class="receipt-summary-value">750.000 VND</span>
+            </div>
+            <div class="receipt-summary-row">
+                <span class="receipt-summary-label">Tax 5%</span>
+                <span class="receipt-summary-value">50.000 VND</span>
+            </div>
+            <div class="receipt-summary-row total">
+                <span class="receipt-summary-label">Total amount</span>
+                <span class="receipt-summary-value">800.000 VND</span>
+            </div>
+        </div>
+
+        <!-- Payment Methods -->
+        <div class="payment-methods-used">
+            <div class="receipt-summary-row">
+                <span class="receipt-summary-label">Cash payment</span>
+                <span class="receipt-summary-value">600.000 VND</span>
+            </div>
+            <div class="receipt-summary-row">
+                <span class="receipt-summary-label">Credit card</span>
+                <span class="receipt-summary-value">200.000 VND</span>
+            </div>
+            <div class="receipt-summary-row">
+                <span class="receipt-summary-label">Remaining</span>
+                <span class="receipt-summary-value">0 VND</span>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="receipt-footer">
+            <div class="receipt-thanks">Thanks for your visit</div>
+            <button class="print-invoice-btn" onclick="window.print()">
+                <i class="fas fa-print"></i> Print invoice
+            </button>
+        </div>
+    </div>
+</body>
+</html>

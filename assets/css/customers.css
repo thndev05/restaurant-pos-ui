@@ -1,0 +1,163 @@
+/* Customers Page Specific Styles */
+
+.customers-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.customers-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.customers-tab {
+    padding: 10px 20px;
+    border: 1px solid var(--border-gray);
+    border-radius: 8px;
+    background: var(--white);
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-gray);
+    transition: all 0.3s ease;
+}
+
+.customers-tab.active {
+    border-color: var(--primary-blue);
+    color: var(--primary-blue);
+    background: rgba(66, 133, 244, 0.05);
+}
+
+.customers-table {
+    width: 100%;
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.customers-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.customers-table thead {
+    background: var(--background-gray);
+}
+
+.customers-table th {
+    padding: 15px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.customers-table td {
+    padding: 15px;
+    border-bottom: 1px solid var(--border-gray);
+    font-size: 14px;
+    color: var(--text-dark);
+}
+
+.customers-table tr:last-child td {
+    border-bottom: none;
+}
+
+.customers-table tr:hover {
+    background: var(--background-gray);
+}
+
+.customer-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.make-order-btn {
+    padding: 8px 16px;
+    background: rgba(66, 133, 244, 0.1);
+    color: var(--primary-blue);
+    border: none;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.make-order-btn:hover {
+    background: var(--primary-blue);
+    color: var(--white);
+}
+
+.customer-action-icon {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: var(--text-gray);
+    transition: all 0.3s ease;
+}
+
+.customer-action-icon:hover {
+    color: var(--primary-blue);
+}
+
+/* Add Customer Modal */
+.phone-input-group {
+    display: flex;
+    gap: 10px;
+}
+
+.country-code {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    border: 1px solid var(--border-gray);
+    border-radius: 8px;
+    background: var(--white);
+    min-width: 100px;
+}
+
+.country-flag {
+    width: 24px;
+    height: 16px;
+    border-radius: 2px;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.modal-actions .btn {
+    flex: 1;
+}
+
+.btn-cancel {
+    background: rgba(66, 133, 244, 0.1);
+    color: var(--primary-blue);
+}
+
+.btn-cancel:hover {
+    background: rgba(66, 133, 244, 0.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .customers-table {
+        overflow-x: auto;
+    }
+
+    .customers-table table {
+        min-width: 800px;
+    }
+}

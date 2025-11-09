@@ -1,0 +1,179 @@
+/* Receipt/Invoice Page Specific Styles */
+
+.receipt-container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 30px;
+    background: var(--white);
+    min-height: 100vh;
+}
+
+.receipt-header {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 2px dashed var(--border-gray);
+    margin-bottom: 20px;
+}
+
+.restaurant-name {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-dark);
+    margin-bottom: 30px;
+}
+
+.receipt-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 30px;
+}
+
+.receipt-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.receipt-info-item {
+    font-size: 14px;
+}
+
+.receipt-info-label {
+    color: var(--text-gray);
+    margin-bottom: 4px;
+}
+
+.receipt-info-value {
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+/* Receipt Table */
+.receipt-table {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.receipt-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.receipt-table thead {
+    border-bottom: 1px solid var(--border-gray);
+}
+
+.receipt-table th {
+    padding: 12px 8px;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-dark);
+    text-transform: uppercase;
+}
+
+.receipt-table td {
+    padding: 12px 8px;
+    font-size: 14px;
+    color: var(--text-dark);
+}
+
+.receipt-table th:last-child,
+.receipt-table td:last-child {
+    text-align: right;
+}
+
+.receipt-table tbody tr {
+    border-bottom: 1px solid var(--background-gray);
+}
+
+/* Receipt Summary */
+.receipt-summary {
+    padding-top: 20px;
+    border-top: 1px solid var(--border-gray);
+    margin-bottom: 30px;
+}
+
+.receipt-summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.receipt-summary-row.total {
+    font-size: 18px;
+    font-weight: 700;
+    padding-top: 15px;
+    border-top: 2px solid var(--border-gray);
+    margin-top: 15px;
+}
+
+.receipt-summary-label {
+    color: var(--text-gray);
+}
+
+.receipt-summary-value {
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.receipt-summary-row.total .receipt-summary-label,
+.receipt-summary-row.total .receipt-summary-value {
+    color: var(--text-dark);
+}
+
+/* Payment Methods Used */
+.payment-methods-used {
+    padding: 15px 0;
+    border-top: 1px dashed var(--border-gray);
+    margin-bottom: 30px;
+}
+
+.receipt-footer {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 2px dashed var(--border-gray);
+}
+
+.receipt-thanks {
+    font-size: 14px;
+    color: var(--text-gray);
+    margin-bottom: 30px;
+}
+
+.print-invoice-btn {
+    width: 100%;
+    padding: 16px;
+    background: var(--primary-blue);
+    color: var(--white);
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.print-invoice-btn:hover {
+    background: var(--primary-blue-hover);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Print Styles */
+@media print {
+    .receipt-container {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .print-invoice-btn {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+}

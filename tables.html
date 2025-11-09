@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant POS - Tables</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/sidebar.css">
+    <link rel="stylesheet" href="assets/css/tables.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <button class="sidebar-toggle">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            
+            <div class="sidebar-logo">
+                <i class="fas fa-utensils"></i>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="home.html" class="nav-item" title="Home">
+                    <i class="fas fa-home"></i>
+                </a>
+                <a href="tables.html" class="nav-item active" title="Tables">
+                    <i class="fas fa-table"></i>
+                </a>
+                <a href="customers.html" class="nav-item" title="Customers">
+                    <i class="fas fa-users"></i>
+                </a>
+                <a href="orders.html" class="nav-item" title="Orders">
+                    <i class="fas fa-receipt"></i>
+                </a>
+            </nav>
+            
+            <div class="sidebar-settings">
+                <i class="fas fa-cog"></i>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <div class="content-area">
+                <!-- Page Header -->
+                <div class="page-header">
+                    <h1 class="page-title">Tables</h1>
+                    <div class="tables-header-actions">
+                        <div class="search-bar">
+                            <i class="fas fa-search search-icon"></i>
+                            <input type="text" class="search-input" placeholder="Search table here...">
+                        </div>
+                        <button class="btn btn-primary" onclick="window.location.href='payment.html'">
+                            Select & Pay
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Table Legend -->
+                <div class="tables-legend">
+                    <div class="legend-item">
+                        <span class="legend-dot available"></span>
+                        <span>Available</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-dot occupied"></span>
+                        <span>Occupied</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-dot reserved"></span>
+                        <span>Reserved</span>
+                    </div>
+                </div>
+
+                <!-- Tables Grid -->
+                <div class="tables-grid">
+                    <!-- Row 1 -->
+                    <div class="table-card">
+                        <div class="table-circle occupied">T- 01</div>
+                    </div>
+                    <div class="table-card">
+                        <div class="table-circle reserved">T- 02</div>
+                    </div>
+                    <div class="table-card">
+                        <div class="table-circle available">T- 03</div>
+                    </div>
+
+                    <!-- Row 2 -->
+                    <div class="table-card">
+                        <div class="table-circle occupied">T- 04</div>
+                    </div>
+                    <div class="table-card">
+                        <div class="table-circle available">T- 05</div>
+                    </div>
+                    <div class="table-card">
+                        <div class="table-circle occupied">T- 06</div>
+                    </div>
+                    <div class="table-card">
+                        <div class="table-circle available">T- 07</div>
+                    </div>
+
+                    <!-- Row 3 -->
+                    <div class="table-card">
+                        <div class="table-circle reserved">T- 02</div>
+                    </div>
+                    <div class="table-card">
+                        <div class="table-circle available">T- 02</div>
+                    </div>
+                    <div class="table-card">
+                        <div class="table-circle reserved">T- 02</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/tables.js"></script>
+</body>
+</html>

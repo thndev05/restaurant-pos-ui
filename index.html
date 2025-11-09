@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant POS System</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <style>
+        .index-container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 30px;
+        }
+
+        .index-title {
+            text-align: center;
+            font-size: 42px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+        }
+
+        .index-subtitle {
+            text-align: center;
+            font-size: 18px;
+            color: var(--text-gray);
+            margin-bottom: 50px;
+        }
+
+        .pages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .page-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .page-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-5px);
+        }
+
+        .page-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--primary-blue), #34A853);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .page-name {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--text-dark);
+        }
+
+        .page-description {
+            font-size: 14px;
+            color: var(--text-gray);
+            line-height: 1.6;
+        }
+
+        .features-section {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .features-title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+        }
+
+        .features-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+            color: var(--text-gray);
+        }
+
+        .feature-icon {
+            color: var(--green-dark);
+            font-size: 18px;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body style="background: var(--background-gray);">
+    <div class="index-container">
+        <h1 class="index-title">🍽️ Restaurant POS System</h1>
+        <p class="index-subtitle">Giao diện quản lý nhà hàng hiện đại và đẹp mắt</p>
+
+        <div class="pages-grid">
+            <a href="login.html" class="page-card">
+                <div class="page-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <i class="fas fa-sign-in-alt"></i>
+                </div>
+                <h2 class="page-name">Login</h2>
+                <p class="page-description">
+                    Trang đăng nhập với giao diện hiện đại. 
+                    Hỗ trợ remember me, show/hide password và quick login.
+                </p>
+            </a>
+
+            <a href="home.html" class="page-card">
+                <div class="page-icon">
+                    <i class="fas fa-home"></i>
+                </div>
+                <h2 class="page-name">Home</h2>
+                <p class="page-description">
+                    Trang đặt món với menu đầy đủ, categories filter, và order details panel. 
+                    Thêm món vào giỏ hàng và quản lý đơn hàng.
+                </p>
+            </a>
+
+            <a href="tables.html" class="page-card">
+                <div class="page-icon">
+                    <i class="fas fa-table"></i>
+                </div>
+                <h2 class="page-name">Tables</h2>
+                <p class="page-description">
+                    Quản lý bàn ăn với 3 trạng thái: Available, Occupied, Reserved. 
+                    Click để xem chi tiết và chuyển trạng thái.
+                </p>
+            </a>
+
+            <a href="customers.html" class="page-card">
+                <div class="page-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h2 class="page-name">Customers</h2>
+                <p class="page-description">
+                    Quản lý danh sách khách hàng với thông tin chi tiết. 
+                    Thêm mới, chỉnh sửa và tạo đơn hàng cho khách hàng.
+                </p>
+            </a>
+
+            <a href="orders.html" class="page-card">
+                <div class="page-icon">
+                    <i class="fas fa-receipt"></i>
+                </div>
+                <h2 class="page-name">Orders</h2>
+                <p class="page-description">
+                    Xem lịch sử đơn hàng với filter, search và phân trang. 
+                    Quản lý trạng thái: Complete, On Hold, Canceled.
+                </p>
+            </a>
+
+            <a href="payment.html" class="page-card">
+                <div class="page-icon">
+                    <i class="fas fa-credit-card"></i>
+                </div>
+                <h2 class="page-name">Payment</h2>
+                <p class="page-description">
+                    Trang thanh toán với numpad, nhiều phương thức thanh toán 
+                    (Cash, Credit), và tính toán số tiền còn thiếu/thừa.
+                </p>
+            </a>
+
+            <a href="receipt.html" class="page-card">
+                <div class="page-icon">
+                    <i class="fas fa-file-invoice"></i>
+                </div>
+                <h2 class="page-name">Receipt</h2>
+                <p class="page-description">
+                    Hóa đơn in được với thông tin đầy đủ: items, prices, payment methods. 
+                    Nút Print invoice để in trực tiếp.
+                </p>
+            </a>
+
+            <a href="menu-management.html" class="page-card">
+                <div class="page-icon" style="background: linear-gradient(135deg, #f97316 0%, #fb923c 100%);">
+                    <i class="fas fa-book-open"></i>
+                </div>
+                <h2 class="page-name">Menu Management</h2>
+                <p class="page-description">
+                    Quản lý menu với CRUD đầy đủ. Thống kê, filter, search, 
+                    modal thêm/sửa món và pagination.
+                </p>
+            </a>
+
+            <a href="reports.html" class="page-card">
+                <div class="page-icon" style="background: linear-gradient(135deg, #10b981 0%, #34d399 100%);">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h2 class="page-name">Reports</h2>
+                <p class="page-description">
+                    Báo cáo doanh thu chi tiết với charts, top món bán chạy,
+                    thống kê theo thời gian và export dữ liệu.
+                </p>
+            </a>
+
+            <a href="components-demo.html" class="page-card">
+                <div class="page-icon" style="background: linear-gradient(135deg, #a855f7 0%, #c084fc 100%);">
+                    <i class="fas fa-cubes"></i>
+                </div>
+                <h2 class="page-name">Components Demo</h2>
+                <p class="page-description">
+                    Thư viện components: Toast notifications, Badges, Buttons
+                    và các utilities UI khác.
+                </p>
+            </a>
+        </div>
+
+        <div class="features-section">
+            <h2 class="features-title">✨ Tính năng nổi bật</h2>
+            <div class="features-list">
+                <div class="feature-item">
+                    <i class="fas fa-check-circle feature-icon"></i>
+                    <span>Modern & Clean Interface</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-check-circle feature-icon"></i>
+                    <span>Responsive Design</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-check-circle feature-icon"></i>
+                    <span>Smooth Animations</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-check-circle feature-icon"></i>
+                    <span>Search & Filter</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-check-circle feature-icon"></i>
+                    <span>Modular CSS Architecture</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-check-circle feature-icon"></i>
+                    <span>Interactive JavaScript</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-check-circle feature-icon"></i>
+                    <span>Print-friendly Receipt</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-check-circle feature-icon"></i>
+                    <span>Payment Processing</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
